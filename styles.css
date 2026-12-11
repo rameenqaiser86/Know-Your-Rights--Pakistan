@@ -10,3 +10,15 @@ color:#173B59;
 font-family:georgia,serif:
 text-align:center;
 }
+
+p{
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+a{
+  color: #173B59;
+  text decoration: none;
+  font-weight: bold;
+}
+
