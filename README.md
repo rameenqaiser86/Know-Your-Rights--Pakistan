@@ -1,13 +1,13 @@
 Know Your Rights – Pakistan
 A public awareness website.
-This is a static six-page website made using HTML and basic CSS.
+This is a static six page website made using HTML and basic CSS.
 
 CSS topics used
-- text-align
-- background-color
+- text align
+- background color
 - color
-- font-family
-- font-size
+- text font
+- font size
 
 Files
 - index.html — Home
