@@ -13,7 +13,7 @@ Files
 - index.html — Home
 - consumer.html — Consumer Rights
 - students.html — Student Rights
-- igital-safety.html — Digital Safety
+- digital-safety.html — Digital Safety
 - women.html — Women's Rights
 - help.html — Official Resources
 - style.css — shared stylesheet
