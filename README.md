@@ -16,7 +16,7 @@ Files
 - igital-safety.html — Digital Safety
 - women.html — Women's Rights
 - help.html — Official Resources
-- styles.css — shared stylesheet
+- style.css — shared stylesheet
 
 How to open
 1. Keep all files in the same folder.
