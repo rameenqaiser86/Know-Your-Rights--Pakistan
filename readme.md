@@ -31,16 +31,16 @@ Team Division
 Folder & File Structure
 
 know-your-rights-pakistan/
-├── index.html              # Page 1 – Home (Member 1)
-├── everyday-rights.html    # Page 2 – Everyday & Consumer Rights (Member 1)
-├── student-rights.html     # Page 3 – Student & Teen Rights (Member 2)
-├── women-gender.html       # Page 4 – Women & Gender Rights (Member 2)
-├── digital-safety.html     # Page 5 – Digital Rights & Cyber Safety (Member 3)
-├── get-help.html           # Page 6 – Legal Assistance & Official Contacts (Member 3)
-├── form.html               # Simple beginner-friendly HTML query form
-├── style.css               # Shared basic stylesheet
-├── README.md               # Project documentation
-└── images/                 # Create this folder and place the images below inside
+├── index.html              
+├── everyday-rights.html    
+├── student-rights.html   
+├── women-gender.html       
+├── digital-safety.html     
+├── get-help.html          
+├── form.html               
+├── style.css             
+├── README.md              
+└── images/                
     ├── home-banner.jpg
     ├── student-rights.jpg
     ├── women-rights.jpg
