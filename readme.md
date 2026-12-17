@@ -10,32 +10,7 @@ A simple, public-awareness static website built to help people in Pakistan under
 *Technologies Used: Basic HTML5 and simple CSS
 ---
 
-
-
-
-
-Folder & File Structure
-
-know-your-rights-pakistan/
-├── index.html              # Page 1 – Home (Member 1)
-├── everyday-rights.html    # Page 2 – Everyday & Consumer Rights (Member 1)
-├── student-rights.html     # Page 3 – Student & Teen Rights (Member 2)
-├── women-gender.html       # Page 4 – Women & Gender Rights (Member 2)
-├── digital-safety.html     # Page 5 – Digital Rights & Cyber Safety (Member 3)
-├── get-help.html           # Page 6 – Legal Assistance & Official Contacts (Member 3)
-├── form.html               # Simple beginner-friendly HTML query form
-├── style.css               # Shared basic stylesheet
-├── README.md               # Project documentation
-└── images/                 # Create this folder and place the images below inside
-    ├── home-banner.jpg
-    ├── student-rights.jpg
-    ├── women-rights.jpg
-    └── digital-safety.jpg
-
----
-
 Image Setup
-
 Make sure the following 4 image files are saved inside the `images/` folder with these **exact filenames** so they load properly in the HTML pages:
 
 1. `images/home-banner.jpg` — Used on `index.html` (Home)
@@ -53,6 +28,23 @@ Team Division
 * Member 4: digital-safety.html (Digital Rights and Cyber Safety) & get-help.html (Legal Assistance and Official Contacts)
 
 ---
+Folder & File Structure
+
+know-your-rights-pakistan/
+├── index.html              # Page 1 – Home (Member 1)
+├── everyday-rights.html    # Page 2 – Everyday & Consumer Rights (Member 1)
+├── student-rights.html     # Page 3 – Student & Teen Rights (Member 2)
+├── women-gender.html       # Page 4 – Women & Gender Rights (Member 2)
+├── digital-safety.html     # Page 5 – Digital Rights & Cyber Safety (Member 3)
+├── get-help.html           # Page 6 – Legal Assistance & Official Contacts (Member 3)
+├── form.html               # Simple beginner-friendly HTML query form
+├── style.css               # Shared basic stylesheet
+├── README.md               # Project documentation
+└── images/                 # Create this folder and place the images below inside
+    ├── home-banner.jpg
+    ├── student-rights.jpg
+    ├── women-rights.jpg
+    └── digital-safety.jpg
 
 How to Run Locally
 
