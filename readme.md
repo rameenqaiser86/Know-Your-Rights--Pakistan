@@ -12,6 +12,10 @@ Project Overview
 *Technologies Used: Basic HTML5 and simple CSS
 ---
 
+
+
+
+
 Folder & File Structure
 
 know-your-rights-pakistan/
