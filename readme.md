@@ -5,8 +5,6 @@ A simple, public-awareness static website built to help people in Pakistan under
 > **Educational Disclaimer:** This website is created solely for educational and public-awareness purposes. It does not constitute formal legal advice. Always verify current laws, amendments, procedures, and helpline numbers through official government sources (`.gov.pk`).
 
 ---
-Project Overview
-
 *Website Name: Know Your Rights – Pakistan
 *Structure: 6 core content pages + 1 simple HTML query form 
 *Technologies Used: Basic HTML5 and simple CSS
