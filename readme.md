@@ -2,12 +2,12 @@ Know Your Rights – Pakistan
 
 A simple, public-awareness static website built to help people in Pakistan understand their basic constitutional rights, legal protections, how to respond when their rights are affected, and where to find official assistance.
 
-> **Educational Disclaimer:** This website is created solely for educational and public-awareness purposes. It does not constitute formal legal advice. Always verify current laws, amendments, procedures, and helpline numbers through official government sources (`.gov.pk`).
+*Educational Disclaimer:* This website is created solely for educational and public-awareness purposes. It does not constitute formal legal advice. Always verify current laws, amendments, procedures, and helpline numbers through official government sources (`.gov.pk`).
 
 ---
-*Website Name: Know Your Rights – Pakistan
-*Structure: 6 core content pages + 1 simple HTML query form 
-*Technologies Used: Basic HTML5 and simple CSS
+Website Name: Know Your Rights – Pakistan
+Structure: 6 core content pages + 1 simple HTML query form 
+Technologies Used: Basic HTML5 and simple CSS
 ---
 
 Image Setup
@@ -45,9 +45,9 @@ know-your-rights-pakistan/
     ├── student-rights.jpg
     ├── women-rights.jpg
     └── digital-safety.jpg
+---
 
 How to Run Locally
-
 1. Download and extract the project folder.
 2. Ensure the `images/` folder contains all four `.jpg` files listed above.
 3. Double-click **`index.html`** to open the website in any web browser (Chrome, Edge, Firefox, Safari).
